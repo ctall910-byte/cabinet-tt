@@ -1,0 +1,12 @@
+.filtres { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+.filtres button { border: 2px solid var(--bleu); background: var(--blanc); color: var(--bleu); border-radius: 999px; padding: .4rem .9rem; font-size: .95rem; font-weight: 600; cursor: pointer; }
+.filtres button[aria-pressed="true"] { background: var(--bleu); color: var(--blanc); }
+.meta { font-size: .9rem; color: var(--gris); margin-bottom: 1.2rem; }
+.article { max-width: 700px; }
+.article h2 { margin-top: 1.8em; }
+.article table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: .95rem; display: block; overflow-x: auto; }
+.article th, .article td { border: 1px solid var(--bleu-clair); padding: .5rem .7rem; text-align: left; white-space: nowrap; }
+.article th { background: var(--bleu-clair); color: var(--bleu); }
+.encadre { background: var(--bleu-clair); border-radius: var(--rayon); padding: 1rem 1.2rem; margin: 1.5rem 0; }
+.encadre p { margin: 0; }
+.partage { display: flex; flex-wrap: wrap; gap: .6rem; margin: 2rem 0 1rem; }

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "pourquoi-separer-argent-commerce-famille",
+    "titre": "Pourquoi séparer l'argent du commerce et l'argent de la famille",
+    "date": "2026-12-13",
+    "categorie": "Gestion du commerce",
+    "resume": "Prendre dans la caisse « juste un peu » semble anodin. Pourtant, c'est l'une des premières causes de commerces qui s'essoufflent.",
+    "lien": "/blog/articles/pourquoi-separer-argent-commerce-famille.html"
+  },
+  {
+    "id": "comment-savoir-si-son-commerce-gagne",
+    "titre": "Comment savoir si son commerce gagne vraiment",
+    "date": "2026-12-13",
+    "categorie": "Gestion du commerce",
+    "resume": "Vous vendez tous les jours, mais gagnez-vous de l'argent ? Un calcul simple vous donne la réponse en dix minutes.",
+    "lien": "/blog/articles/comment-savoir-si-son-commerce-gagne.html"
+  },
+  {
+    "id": "comment-tenir-cahier-de-caisse-simple",
+    "titre": "Comment tenir un cahier de caisse simple",
+    "date": "2026-12-13",
+    "categorie": "Gestion du commerce",
+    "resume": "Un cahier, un stylo et cinq colonnes suffisent. Voici comment commencer dès aujourd'hui.",
+    "lien": "/blog/articles/comment-tenir-cahier-de-caisse-simple.html"
+  }
+]
