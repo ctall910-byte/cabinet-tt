@@ -1,8 +1,0 @@
-.hero { padding: 3rem 0 2.5rem; background: var(--blanc); }
-.hero h1 { max-width: 20ch; }
-.hero p.promesse { font-size: 1.2rem; max-width: 52ch; }
-.hero .boutons { margin-top: 1.25rem; }
-@media (min-width: 900px) { .hero { padding: 4.5rem 0 4rem; } }
-.temoignages .carte { background: var(--blanc); border: 1px solid var(--bleu-clair); }
-.articles-recents .carte { background: var(--blanc); border: 1px solid var(--bleu-clair); }
-.bandeau-final { background: var(--bleu-clair); text-align: left; }
