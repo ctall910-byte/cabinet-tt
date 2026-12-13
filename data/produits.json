@@ -1,0 +1,8 @@
+[
+  { "id": "separer-argent", "type": "ebook", "titre": "Sépare ton argent, sauve ton business", "description": "La méthode des 2 poches pour ne plus mélanger l'argent du commerce et celui de la famille.", "prix": 2500, "image": "", "lien": "" },
+  { "id": "reprenez-controle", "type": "ebook", "titre": "Reprenez le contrôle de votre temps", "description": "Un guide simple pour mieux organiser vos journées d'entrepreneur.", "prix": 2000, "image": "", "lien": "" },
+  { "id": "dico-entrepreneur", "type": "ebook", "titre": "Le dico de l'entrepreneur", "description": "Les mots de la finance et de la gestion expliqués en français simple.", "prix": 1500, "image": "", "lien": "" },
+  { "id": "commerce-gagne", "type": "ebook", "titre": "Mon commerce gagne-t-il vraiment ?", "description": "Une comptabilité simple, en FCFA, pour savoir si votre commerce gagne de l'argent.", "prix": 3000, "image": "", "lien": "" },
+  { "id": "technote", "type": "solution", "titre": "Technote", "description": "Application pour les enseignants : suivre ses classes et ses notes simplement.", "prix": 5000, "image": "", "lien": "" },
+  { "id": "ne-ka-djate", "type": "solution", "titre": "Ne ka Djaté", "description": "Comptabilité simplifiée pour petits commerces : ventes, dépenses et bénéfice.", "prix": null, "image": "", "lien": "" }
+]
